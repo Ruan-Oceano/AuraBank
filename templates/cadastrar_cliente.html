@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastrar cliente</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Cadastrar cliente</h1>
+
+        {% if mensagem %}
+            <p>{{ mensagem }}</p>
+        {% endif %}
+
+        <form method="POST">
+
+            <label>Nome:</label>
+            <input type="text" name="nome" required>
+
+            <label>CPF:</label>
+            <input type="text" name="cpf" required>
+
+            <label>Telefone:</label>
+            <input type="text" name="telefone" required>
+
+            <label>Salário:</label>
+            <input type="number"
+                   name="salario"
+                   step="0.01"
+                   min="0"
+                   required>
+
+            <button type="submit">
+                Cadastrar
+            </button>
+
+        </form>
+
+        <a href="/">Voltar</a>
+
+    </div>
+
+</body>
+</html>

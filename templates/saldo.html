@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Consultar saldo</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Consultar saldo</h1>
+
+        <form method="POST">
+
+            <label>Número da conta:</label>
+
+            <input type="text"
+                   name="numero_conta"
+                   required>
+
+            <button type="submit">
+                Consultar
+            </button>
+
+        </form>
+
+        {% if conta %}
+
+            <h2>Informações da conta</h2>
+
+            <p>
+                Número:
+                {{ conta.numero_conta }}
+            </p>
+
+            <p>
+                Titular:
+                {{ conta.cliente.nome }}
+            </p>
+
+            <p>
+                CPF:
+                {{ conta.cliente.cpf }}
+            </p>
+
+            <p>
+                Tipo:
+                {{ conta.tipo }}
+            </p>
+
+            <p>
+                Saldo:
+                R$ {{ "%.2f"|format(conta.saldo) }}
+            </p>
+
+            <a href="{{ url_for(
+                'historico',
+                numero_conta=conta.numero_conta
+            ) }}">
+                Consultar histórico
+            </a>
+
+        {% endif %}
+
+        {% if mensagem %}
+            <p>{{ mensagem }}</p>
+        {% endif %}
+
+        <a href="/">Voltar</a>
+
+    </div>
+
+</body>
+</html>

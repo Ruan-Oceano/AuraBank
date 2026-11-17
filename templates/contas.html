@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Contas</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Contas cadastradas</h1>
+
+        {% if contas %}
+
+            <table>
+
+                <tr>
+                    <th>Conta</th>
+                    <th>Titular</th>
+                    <th>CPF</th>
+                    <th>Tipo</th>
+                    <th>Saldo</th>
+                    <th>Histórico</th>
+                </tr>
+
+                {% for conta in contas %}
+
+                <tr>
+
+                    <td>{{ conta.numero_conta }}</td>
+
+                    <td>{{ conta.cliente.nome }}</td>
+
+                    <td>{{ conta.cliente.cpf }}</td>
+
+                    <td>{{ conta.tipo }}</td>
+
+                    <td>
+                        R$ {{ "%.2f"|format(conta.saldo) }}
+                    </td>
+
+                    <td>
+                        <a href="{{ url_for(
+                            'historico',
+                            numero_conta=conta.numero_conta
+                        ) }}">
+                            Consultar
+                        </a>
+                    </td>
+
+                </tr>
+
+                {% endfor %}
+
+            </table>
+
+        {% else %}
+
+            <p>
+                Ainda não existem contas cadastradas.
+            </p>
+
+        {% endif %}
+
+        <a href="/">Voltar</a>
+
+    </div>
+
+</body>
+</html>

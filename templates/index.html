@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cinzel:wght@600;700&family=Rye&display=swap"
+          rel="stylesheet">
+
+    <meta charset="UTF-8">
+    <title>Aura Bank</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Aura Bank</h1>
+        <h3>Bem-vindo!</h3>
+
+        <a href="/cadastrar-cliente">
+            <button>Cadastrar cliente</button>
+        </a>
+
+        <a href="/criar-conta">
+            <button>Criar conta</button>
+        </a>
+
+        <a href="/saldo">
+            <button>Ver saldo</button>
+        </a>
+
+        <a href="/depositar">
+            <button>Depositar</button>
+        </a>
+
+        <a href="/sacar">
+            <button>Sacar</button>
+        </a>
+
+        <a href="/contas">
+            <button>Listar contas</button>
+        </a>
+
+        <a href="/patrimonio">
+            <button>Consultar patrimônio</button>
+        </a>
+
+    </div>
+
+</body>
+</html>

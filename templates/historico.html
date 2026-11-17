@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Histórico da conta</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Histórico da conta</h1>
+
+        <h2>Conta {{ conta.numero_conta }}</h2>
+
+        <p>Titular: {{ conta.cliente.nome }}</p>
+
+        <p>Saldo atual:
+            R$ {{ "%.2f"|format(conta.saldo) }}
+        </p>
+
+        {% if historico %}
+
+            <table>
+
+                <tr>
+                    <th>Data</th>
+                    <th>Tipo</th>
+                    <th>Descrição</th>
+                    <th>Valor</th>
+                    <th>Saldo após operação</th>
+                </tr>
+
+                {% for transacao in historico %}
+
+                <tr>
+
+                    <td>
+                        {{ transacao.data_hora.strftime(
+                            "%d/%m/%Y %H:%M:%S"
+                        ) }}
+                    </td>
+
+                    <td>{{ transacao.tipo }}</td>
+
+                    <td>{{ transacao.descricao }}</td>
+
+                    <td>
+                        R$ {{ "%.2f"|format(transacao.valor) }}
+                    </td>
+
+                    <td>
+                        R$ {{ "%.2f"|format(transacao.saldo_apos) }}
+                    </td>
+
+                </tr>
+
+                {% endfor %}
+
+            </table>
+
+        {% else %}
+
+            <p>Essa conta ainda não possui transações.</p>
+
+        {% endif %}
+
+        <a href="{{ url_for('listar_contas') }}">
+            Voltar para contas
+        </a>
+
+    </div>
+
+</body>
+</html>
