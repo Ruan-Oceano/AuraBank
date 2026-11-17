@@ -1,9 +1,9 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 
 <head>
     <meta charset="UTF-8">
-
     <title>Cadastrar cliente</title>
 
     <link rel="stylesheet"
@@ -16,6 +16,10 @@
 
         <h1>Cadastrar cliente</h1>
 
+        {% if mensagem %}
+            <p>{{ mensagem }}</p>
+        {% endif %}
+
         <form method="POST">
 
             <label>Nome:</label>
@@ -27,8 +31,12 @@
             <label>Telefone:</label>
             <input type="text" name="telefone" required>
 
-            <label>Email:</label>
-            <input type="email" name="email" required>
+            <label>Salário:</label>
+            <input type="number"
+                   name="salario"
+                   step="0.01"
+                   min="0"
+                   required>
 
             <button type="submit">
                 Cadastrar
@@ -36,12 +44,9 @@
 
         </form>
 
-        <a href="/">
-            Voltar
-        </a>
+        <a href="/">Voltar</a>
 
     </div>
 
 </body>
-
 </html>

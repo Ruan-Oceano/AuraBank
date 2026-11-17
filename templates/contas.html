@@ -1,9 +1,9 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 
 <head>
     <meta charset="UTF-8">
-
     <title>Contas</title>
 
     <link rel="stylesheet"
@@ -22,24 +22,36 @@
 
                 <tr>
                     <th>Conta</th>
+                    <th>Titular</th>
                     <th>CPF</th>
+                    <th>Tipo</th>
                     <th>Saldo</th>
+                    <th>Histórico</th>
                 </tr>
 
-                {% for numero, dados in contas.items() %}
+                {% for conta in contas %}
 
                 <tr>
 
+                    <td>{{ conta.numero_conta }}</td>
+
+                    <td>{{ conta.cliente.nome }}</td>
+
+                    <td>{{ conta.cliente.cpf }}</td>
+
+                    <td>{{ conta.tipo }}</td>
+
                     <td>
-                        {{ numero }}
+                        R$ {{ "%.2f"|format(conta.saldo) }}
                     </td>
 
                     <td>
-                        {{ dados["cpf_cliente"] }}
-                    </td>
-
-                    <td>
-                        R$ {{ "%.2f"|format(dados["saldo"]) }}
+                        <a href="{{ url_for(
+                            'historico',
+                            numero_conta=conta.numero_conta
+                        ) }}">
+                            Consultar
+                        </a>
                     </td>
 
                 </tr>
@@ -56,12 +68,9 @@
 
         {% endif %}
 
-        <a href="/">
-            Voltar
-        </a>
+        <a href="/">Voltar</a>
 
     </div>
 
 </body>
-
 </html>

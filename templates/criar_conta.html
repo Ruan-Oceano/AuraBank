@@ -1,9 +1,9 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 
 <head>
     <meta charset="UTF-8">
-
     <title>Criar conta</title>
 
     <link rel="stylesheet"
@@ -23,20 +23,48 @@
         <form method="POST">
 
             <label>Número da conta:</label>
-
-            <input
-                type="text"
-                name="numero_conta"
-                required
-            >
+            <input type="text"
+                   name="numero_conta"
+                   required>
 
             <label>CPF do titular:</label>
+            <input type="text"
+                   name="cpf_cliente"
+                   required>
 
-            <input
-                type="text"
-                name="cpf_cliente"
-                required
-            >
+            <label>Tipo de conta:</label>
+
+            <select name="tipo_conta"
+                    id="tipo_conta"
+                    required>
+
+                <option value="">Selecione</option>
+                <option value="corrente">Conta Corrente</option>
+                <option value="poupanca">Conta Poupança</option>
+
+            </select>
+
+            <div id="campo_manutencao" hidden>
+
+                <label>Taxa de manutenção:</label>
+
+                <input type="number"
+                       name="taxa_manutencao"
+                       step="0.01"
+                       min="0">
+
+            </div>
+
+            <div id="campo_rendimento" hidden>
+
+                <label>Taxa de rendimento (%):</label>
+
+                <input type="number"
+                       name="taxa_rendimento"
+                       step="0.01"
+                       min="0">
+
+            </div>
 
             <button type="submit">
                 Criar conta
@@ -44,12 +72,35 @@
 
         </form>
 
-        <a href="/">
-            Voltar
-        </a>
+        <a href="/">Voltar</a>
 
     </div>
 
-</body>
+    <script>
 
+        const tipoConta = document.getElementById("tipo_conta");
+
+        const campoManutencao =
+            document.getElementById("campo_manutencao");
+
+        const campoRendimento =
+            document.getElementById("campo_rendimento");
+
+        function atualizarCampos() {
+
+            campoManutencao.hidden =
+                tipoConta.value !== "corrente";
+
+            campoRendimento.hidden =
+                tipoConta.value !== "poupanca";
+
+        }
+
+        tipoConta.addEventListener("change", atualizarCampos);
+
+        atualizarCampos();
+
+    </script>
+
+</body>
 </html>

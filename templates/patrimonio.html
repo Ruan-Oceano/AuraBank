@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Patrimônio da agência</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Patrimônio da agência</h1>
+
+        <h2>{{ agencia.nome }}</h2>
+
+        <p>
+            Número da agência:
+            {{ agencia.numero }}
+        </p>
+
+        <h2>
+            Patrimônio total:
+        </h2>
+
+        <p>
+            R$ {{ "%.2f"|format(patrimonio) }}
+        </p>
+
+        <a href="/">Voltar</a>
+
+    </div>
+
+</body>
+</html>
