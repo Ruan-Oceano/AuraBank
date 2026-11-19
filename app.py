@@ -1,11 +1,20 @@
 print("EXECUTANDO NOVA VERSÃO DO AURABANK")
 
+import os
 from flask import Flask, render_template, request, redirect, url_for
-from AuraBank import Agencia
+from AuraBank import Agencia, salvar_dados_bancarios, carregar_dados_bancarios
 
 app = Flask(__name__)
 
-agencia = Agencia("AuraBank", "0001")
+ARQUIVO = "banco_dados.json"
+
+if os.path.exists(ARQUIVO):
+    agencia = carregar_dados_bancarios(ARQUIVO)[0]
+else:
+    agencia = Agencia("AuraBank", "001")
+
+def salvar():
+    salvar_dados_bancarios([agencia], ARQUIVO)
 
 
 @app.route("/")
@@ -33,6 +42,7 @@ def cadastrar_cliente():
         cliente = agencia.cadastrar_cliente(nome, cpf, salario, telefone)
 
         if cliente:
+            salvar()
             return redirect(url_for("inicio"))
 
         mensagem = "Já existe um cliente cadastrado com esse CPF."
@@ -74,6 +84,12 @@ def criar_conta():
         else:
             mensagem = "Não foi possível criar a conta. Verifique os dados."
 
+        if conta:
+            salvar()
+            mensagem = "Conta criada com sucesso!"
+        else:
+            mensagem = "Não foi possível criar a conta. Verifique os dados."
+
     return render_template("criar_conta.html", mensagem=mensagem)
 
 
@@ -106,6 +122,9 @@ def depositar():
         except (ValueError, TypeError):
             sucesso = False
 
+        if sucesso:
+            salvar()
+
         mensagem = (
             "Depósito realizado com sucesso!"
             if sucesso else "Não foi possível realizar o depósito."
@@ -127,6 +146,9 @@ def sacar():
             sucesso = conta is not None and conta.sacar(valor)
         except (ValueError, TypeError):
             sucesso = False
+
+        if sucesso:
+            salvar()
 
         mensagem = (
             "Saque realizado com sucesso!"

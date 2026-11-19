@@ -1,5 +1,6 @@
 from abc import ABC, abstractmethod
 from datetime import datetime
+import json
 
 
 class Transacao:
@@ -198,3 +199,83 @@ class Agencia:
 
     def calcular_patrimonio(self):
         return sum(conta.saldo for conta in self.contas)
+
+def salvar_dados_bancarios(agencias, nome_arquivo="banco_dados.json"):
+    dados_export = []
+
+    for agencia in agencias:
+        agencia_dict = {
+            "numero": agencia.numero,
+            "nome": agencia.nome,
+            "clientes": []
+        }
+
+    for cliente in agencia.clientes:
+        cliente_dict = {
+            "nome": cliente.nome,
+            "cpf": cliente.cpf,
+            "salario": cliente.salario,
+            "telefone": cliente.telefone,
+            "contas": []
+        }
+
+    for conta in cliente.contas:
+        conta_dict = {
+            "numero_conta": conta.numero_conta,
+            "tipo": "poupanca" if isinstance(conta, ContaPoupanca) else "corrente",
+            "saldo": conta.saldo,
+            "transacoes": [
+                {
+                    "tipo": transacao.tipo,
+                    "valor": transacao.valor,
+                    "descricao": transacao.descricao,
+                    "data_hora": transacao.data_hora.isoformat(),
+                    "saldo_apos": transacao.saldo_apos
+                }
+                for transacao in conta.historico_transacoes
+            ]
+        }
+        if isinstance(conta, ContaCorrente):
+            conta_dict["taxa_manutencao"] = conta.taxa_manutencao
+        elif isinstance(conta, ContaPoupanca):
+            conta_dict["taxa_rendimento"] = conta.taxa_rendimento
+
+            cliente_dict["contas"].append(conta_dict)
+        agencia_dict["clientes"].append(cliente_dict)
+    dados_export.append(agencia_dict)
+
+    with open(nome_arquivo, 'w', encoding='utf-8') as f:
+        json.dump(dados_export, f, indent=2, ensure_ascii=False)
+    print(f'Dados bancários salvos em {nome_arquivo}')
+
+def carregar_dados_bancarios(nome_arquivo="banco_dados.json"):
+    with open(nome_arquivo, 'r', encoding='utf-8') as f:
+        dados_brutos = json.load(f)
+
+    agencias = []
+    for ag in dados_brutos:
+        agencia = Agencia(ag["nome"], ag["numero"])
+
+        for cl in ag["clientes"]:
+            cliente = agencia.cadastrar_cliente(cl["nome"], cl["cpf"], cl["salario"], cl["telefone"])
+            if not cliente:
+                continue
+
+            for ct in cl["contas"]:
+                if "poupanca" in ct["tipo"].lower().replace("ç", "c"):
+                    conta = agencia.criar_conta_poupanca(ct["numero_conta"], cliente.cpf, ct.get("taxa_rendimento", 0.0))
+                else:
+                    conta = agencia.criar_conta_corrente(ct["numero_conta"], cliente.cpf, ct.get("taxa_manutencao", 0.0))
+
+                if not conta:
+                    continue
+
+                conta.saldo = float(ct["saldo"])
+
+                for tr in ct.get("transacoes", []):
+                    t = Transacao(tr["tipo"], tr["valor"], tr.get("descricao", ""), tr.get("saldo_apos", 0.0))
+                    if "data_hora" in tr:
+                        t.data_hora = datetime.fromisoformat(tr["data_hora"])
+                    conta.historico_transacoes.append(t)
+            agencias.append(agencia)
+        return agencias

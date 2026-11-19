@@ -1,0 +1,15 @@
+[
+  {
+    "numero": "001",
+    "nome": "AuraBank",
+    "clientes": [
+      {
+        "nome": "Joao",
+        "cpf": "999",
+        "salario": 20000.0,
+        "telefone": "1203",
+        "contas": []
+      }
+    ]
+  }
+]
