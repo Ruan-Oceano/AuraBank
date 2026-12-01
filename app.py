@@ -1,11 +1,23 @@
 print("EXECUTANDO NOVA VERSÃO DO AURABANK")
 
+import unicodedata
+import plotly.express as px
+import plotly.io as pio
+import os
 from flask import Flask, render_template, request, redirect, url_for
-from AuraBank import Agencia
+from AuraBank import Agencia, salvar_dados_bancarios, carregar_dados_bancarios
 
 app = Flask(__name__)
 
-agencia = Agencia("AuraBank", "0001")
+ARQUIVO = "banco_dados.json"
+
+if os.path.exists(ARQUIVO):
+    agencia = carregar_dados_bancarios(ARQUIVO)[0]
+else:
+    agencia = Agencia("AuraBank", "001")
+
+def salvar():
+    salvar_dados_bancarios([agencia], ARQUIVO)
 
 
 @app.route("/")
@@ -33,6 +45,7 @@ def cadastrar_cliente():
         cliente = agencia.cadastrar_cliente(nome, cpf, salario, telefone)
 
         if cliente:
+            salvar()
             return redirect(url_for("inicio"))
 
         mensagem = "Já existe um cliente cadastrado com esse CPF."
@@ -74,6 +87,12 @@ def criar_conta():
         else:
             mensagem = "Não foi possível criar a conta. Verifique os dados."
 
+        if conta:
+            salvar()
+            mensagem = "Conta criada com sucesso!"
+        else:
+            mensagem = "Não foi possível criar a conta. Verifique os dados."
+
     return render_template("criar_conta.html", mensagem=mensagem)
 
 
@@ -106,6 +125,9 @@ def depositar():
         except (ValueError, TypeError):
             sucesso = False
 
+        if sucesso:
+            salvar()
+
         mensagem = (
             "Depósito realizado com sucesso!"
             if sucesso else "Não foi possível realizar o depósito."
@@ -127,6 +149,9 @@ def sacar():
             sucesso = conta is not None and conta.sacar(valor)
         except (ValueError, TypeError):
             sucesso = False
+
+        if sucesso:
+            salvar()
 
         mensagem = (
             "Saque realizado com sucesso!"
@@ -162,6 +187,225 @@ def patrimonio():
         patrimonio=agencia.calcular_patrimonio()
     )
 
+@app.route("/grafico-saldos")
+def grafico_saldos():
+
+    if not agencia.contas:
+        return render_template(
+            "grafico_saldos.html",
+            grafico_html=None,
+            mensagem="Ainda não existem contas cadastradas."
+        )
+
+    numeros = [
+        conta.numero_conta
+        for conta in agencia.contas
+    ]
+
+    saldos = [
+        conta.saldo
+        for conta in agencia.contas
+    ]
+
+    fig = px.bar(
+        x=numeros,
+        y=saldos,
+        title="Saldo por conta",
+        labels={
+            "x": "Número da conta",
+            "y": "Saldo (R$)"
+        },
+        text_auto=".2f"
+    )
+
+    fig.update_layout(
+        template="plotly_white",
+        xaxis_title="Número da conta",
+        yaxis_title="Saldo (R$)"
+    )
+
+    grafico_html = pio.to_html(
+        fig,
+        full_html=False,
+        include_plotlyjs="cdn"
+    )
+
+    return render_template(
+        "grafico_saldos.html",
+        grafico_html=grafico_html,
+        mensagem=None
+    )
+
+@app.route("/grafico-tipos-contas")
+def grafico_tipos_contas():
+
+    tipos = {
+        "Conta Corrente": 0,
+        "Conta Poupança": 0
+    }
+
+    for conta in agencia.contas:
+        tipos[conta.tipo] += 1
+
+    if not agencia.contas:
+        return render_template(
+            "grafico_tipos.html",
+            grafico_html=None,
+            mensagem="Ainda não existem contas cadastradas."
+        )
+
+    fig = px.pie(
+        names=list(tipos.keys()),
+        values=list(tipos.values()),
+        title="Distribuição dos tipos de conta",
+        hole=0.35
+    )
+
+    fig.update_traces(
+        textinfo="label+percent",
+        textposition="inside"
+    )
+
+    fig.update_layout(
+        template="plotly_white"
+    )
+
+    grafico_html = pio.to_html(
+        fig,
+        full_html=False,
+        include_plotlyjs="cdn"
+    )
+
+    return render_template(
+        "grafico_tipos.html",
+        grafico_html=grafico_html,
+        mensagem=None
+    )
+
+
+@app.route("/grafico-evolucao")
+def grafico_evolucao():
+
+    dados = []
+
+    for conta in agencia.contas:
+
+        for transacao in conta.historico_transacoes:
+
+            dados.append({
+                "Conta": conta.numero_conta,
+                "Data": transacao.data_hora,
+                "Saldo": transacao.saldo_apos
+            })
+
+    if not dados:
+        return render_template(
+            "grafico_evolucao.html",
+            grafico_html=None,
+            mensagem="Ainda não existem transações registradas."
+        )
+
+    fig = px.line(
+        dados,
+        x="Data",
+        y="Saldo",
+        color="Conta",
+        title="Evolução do saldo das contas",
+        markers=True,
+        labels={
+            "Data": "Data da transação",
+            "Saldo": "Saldo (R$)",
+            "Conta": "Número da conta"
+        }
+    )
+
+    fig.update_layout(
+        template="plotly_white",
+        xaxis_title="Data",
+        yaxis_title="Saldo (R$)",
+        hovermode="x unified"
+    )
+
+    grafico_html = pio.to_html(
+        fig,
+        full_html=False,
+        include_plotlyjs="cdn"
+    )
+
+    return render_template(
+        "grafico_evolucao.html",
+        grafico_html=grafico_html,
+        mensagem=None
+    )
+
+
+
+@app.route("/grafico-movimentacoes")
+def grafico_movimentacoes():
+
+    totais = {
+        "Depósitos": 0,
+        "Saques": 0
+    }
+
+    for conta in agencia.contas:
+
+        for transacao in conta.historico_transacoes:
+
+            tipo = unicodedata.normalize(
+                "NFD", transacao.tipo.casefold()
+            )
+
+            tipo = "".join(
+                caractere
+                for caractere in tipo
+                if unicodedata.category(caractere) != "Mn"
+            )
+
+            if tipo == "deposito":
+                totais["Depósitos"] += transacao.valor
+
+            elif tipo == "saque":
+                totais["Saques"] += transacao.valor
+
+    if not any(
+        conta.historico_transacoes
+        for conta in agencia.contas
+    ):
+        return render_template(
+            "grafico_movimentacoes.html",
+            grafico_html=None,
+            mensagem="Ainda não existem transações registradas."
+        )
+
+    fig = px.bar(
+        x=list(totais.keys()),
+        y=list(totais.values()),
+        title="Comparação entre depósitos e saques",
+        labels={
+            "x": "Tipo de movimentação",
+            "y": "Valor total (R$)"
+        },
+        text_auto=".2f"
+    )
+
+    fig.update_layout(
+        template="plotly_white",
+        xaxis_title="Tipo de movimentação",
+        yaxis_title="Valor total (R$)"
+    )
+
+    grafico_html = pio.to_html(
+        fig,
+        full_html=False,
+        include_plotlyjs="cdn"
+    )
+
+    return render_template(
+        "grafico_movimentacoes.html",
+        grafico_html=grafico_html,
+        mensagem=None
+    )
 
 if __name__ == "__main__":
     app.run(debug=True)

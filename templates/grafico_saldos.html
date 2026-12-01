@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+
+    <title>Gráfico de saldos</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Saldo por conta</h1>
+
+        {% if mensagem %}
+
+            <p>{{ mensagem }}</p>
+
+        {% endif %}
+
+        {% if grafico_html %}
+
+            {{ grafico_html | safe }}
+
+        {% endif %}
+
+        <a href="/">Voltar</a>
+
+    </div>
+
+</body>
+
+</html>

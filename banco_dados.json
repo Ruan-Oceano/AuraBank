@@ -1,0 +1,2639 @@
+[
+  {
+    "numero": "001",
+    "nome": "AuraBank",
+    "clientes": [
+      {
+        "nome": "Ruan",
+        "cpf": "123",
+        "salario": 2000.0,
+        "telefone": "999",
+        "contas": [
+          {
+            "numero_conta": "1001",
+            "tipo": "corrente",
+            "saldo": 11698.16,
+            "transacoes": [
+              {
+                "tipo": "Depósito",
+                "valor": 1387.03,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-01-05T10:00:00",
+                "saldo_apos": 1387.03
+              },
+              {
+                "tipo": "Saque",
+                "valor": 61.25,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-01-20T15:30:00",
+                "saldo_apos": 1325.78
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 767.55,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-02-05T10:00:00",
+                "saldo_apos": 2093.33
+              },
+              {
+                "tipo": "Saque",
+                "valor": 150.44,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-02-20T15:30:00",
+                "saldo_apos": 1942.89
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1552.0,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-03-05T10:00:00",
+                "saldo_apos": 3494.89
+              },
+              {
+                "tipo": "Saque",
+                "valor": 354.51,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-03-20T15:30:00",
+                "saldo_apos": 3140.38
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1816.71,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-04-05T10:00:00",
+                "saldo_apos": 4957.09
+              },
+              {
+                "tipo": "Saque",
+                "valor": 89.12,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-04-20T15:30:00",
+                "saldo_apos": 4867.97
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1017.27,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-05-05T10:00:00",
+                "saldo_apos": 5885.24
+              },
+              {
+                "tipo": "Saque",
+                "valor": 63.41,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-05-20T15:30:00",
+                "saldo_apos": 5821.83
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 671.68,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-06-05T10:00:00",
+                "saldo_apos": 6493.51
+              },
+              {
+                "tipo": "Saque",
+                "valor": 277.41,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-06-20T15:30:00",
+                "saldo_apos": 6216.1
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 345.11,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-07-05T10:00:00",
+                "saldo_apos": 6561.21
+              },
+              {
+                "tipo": "Saque",
+                "valor": 139.48,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-07-20T15:30:00",
+                "saldo_apos": 6421.73
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1404.8,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-08-05T10:00:00",
+                "saldo_apos": 7826.53
+              },
+              {
+                "tipo": "Saque",
+                "valor": 295.22,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-08-20T15:30:00",
+                "saldo_apos": 7531.31
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 674.75,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-09-05T10:00:00",
+                "saldo_apos": 8206.06
+              },
+              {
+                "tipo": "Saque",
+                "valor": 315.17,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-09-20T15:30:00",
+                "saldo_apos": 7890.89
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1676.03,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-10-05T10:00:00",
+                "saldo_apos": 9566.92
+              },
+              {
+                "tipo": "Saque",
+                "valor": 52.92,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-10-20T15:30:00",
+                "saldo_apos": 9514.0
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1669.89,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-11-05T10:00:00",
+                "saldo_apos": 11183.89
+              },
+              {
+                "tipo": "Saque",
+                "valor": 364.16,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-11-20T15:30:00",
+                "saldo_apos": 10819.73
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 878.43,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-12-05T10:00:00",
+                "saldo_apos": 11698.16
+              }
+            ],
+            "taxa_manutencao": 13.89
+          },
+          {
+            "numero_conta": "1002",
+            "tipo": "poupanca",
+            "saldo": 11695.22,
+            "transacoes": [
+              {
+                "tipo": "Depósito",
+                "valor": 1927.26,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-01-05T10:00:00",
+                "saldo_apos": 1927.26
+              },
+              {
+                "tipo": "Saque",
+                "valor": 201.47,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-01-20T15:30:00",
+                "saldo_apos": 1725.79
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 457.67,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-02-05T10:00:00",
+                "saldo_apos": 2183.46
+              },
+              {
+                "tipo": "Saque",
+                "valor": 93.52,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-02-20T15:30:00",
+                "saldo_apos": 2089.94
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1740.74,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-03-05T10:00:00",
+                "saldo_apos": 3830.68
+              },
+              {
+                "tipo": "Saque",
+                "valor": 321.68,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-03-20T15:30:00",
+                "saldo_apos": 3509.0
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1672.12,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-04-05T10:00:00",
+                "saldo_apos": 5181.12
+              },
+              {
+                "tipo": "Saque",
+                "valor": 378.38,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-04-20T15:30:00",
+                "saldo_apos": 4802.74
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1211.59,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-05-05T10:00:00",
+                "saldo_apos": 6014.33
+              },
+              {
+                "tipo": "Saque",
+                "valor": 487.9,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-05-20T15:30:00",
+                "saldo_apos": 5526.43
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 943.51,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-06-05T10:00:00",
+                "saldo_apos": 6469.94
+              },
+              {
+                "tipo": "Saque",
+                "valor": 298.42,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-06-20T15:30:00",
+                "saldo_apos": 6171.52
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1709.99,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-07-05T10:00:00",
+                "saldo_apos": 7881.51
+              },
+              {
+                "tipo": "Saque",
+                "valor": 328.33,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-07-20T15:30:00",
+                "saldo_apos": 7553.18
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1764.9,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-08-05T10:00:00",
+                "saldo_apos": 9318.08
+              },
+              {
+                "tipo": "Saque",
+                "valor": 309.81,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-08-20T15:30:00",
+                "saldo_apos": 9008.27
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1497.77,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-09-05T10:00:00",
+                "saldo_apos": 10506.04
+              },
+              {
+                "tipo": "Saque",
+                "valor": 70.62,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-09-20T15:30:00",
+                "saldo_apos": 10435.42
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 687.43,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-10-05T10:00:00",
+                "saldo_apos": 11122.85
+              },
+              {
+                "tipo": "Saque",
+                "valor": 180.22,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-10-20T15:30:00",
+                "saldo_apos": 10942.63
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 435.65,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-11-05T10:00:00",
+                "saldo_apos": 11378.28
+              },
+              {
+                "tipo": "Saque",
+                "valor": 154.76,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-11-20T15:30:00",
+                "saldo_apos": 11223.52
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 471.7,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-12-05T10:00:00",
+                "saldo_apos": 11695.22
+              }
+            ],
+            "taxa_rendimento": 6.34
+          }
+        ]
+      },
+      {
+        "nome": "Joao",
+        "cpf": "321",
+        "salario": 2500.0,
+        "telefone": "777",
+        "contas": [
+          {
+            "numero_conta": "1003",
+            "tipo": "poupanca",
+            "saldo": 9697.26,
+            "transacoes": [
+              {
+                "tipo": "Depósito",
+                "valor": 1380.66,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-01-05T10:00:00",
+                "saldo_apos": 1380.66
+              },
+              {
+                "tipo": "Saque",
+                "valor": 214.17,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-01-20T15:30:00",
+                "saldo_apos": 1166.49
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 929.31,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-02-05T10:00:00",
+                "saldo_apos": 2095.8
+              },
+              {
+                "tipo": "Saque",
+                "valor": 144.28,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-02-20T15:30:00",
+                "saldo_apos": 1951.52
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 753.86,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-03-05T10:00:00",
+                "saldo_apos": 2705.38
+              },
+              {
+                "tipo": "Saque",
+                "valor": 471.49,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-03-20T15:30:00",
+                "saldo_apos": 2233.89
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1401.66,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-04-05T10:00:00",
+                "saldo_apos": 3635.55
+              },
+              {
+                "tipo": "Saque",
+                "valor": 324.11,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-04-20T15:30:00",
+                "saldo_apos": 3311.44
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 590.94,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-05-05T10:00:00",
+                "saldo_apos": 3902.38
+              },
+              {
+                "tipo": "Saque",
+                "valor": 378.11,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-05-20T15:30:00",
+                "saldo_apos": 3524.27
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 577.78,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-06-05T10:00:00",
+                "saldo_apos": 4102.05
+              },
+              {
+                "tipo": "Saque",
+                "valor": 220.75,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-06-20T15:30:00",
+                "saldo_apos": 3881.3
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1982.19,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-07-05T10:00:00",
+                "saldo_apos": 5863.49
+              },
+              {
+                "tipo": "Saque",
+                "valor": 338.0,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-07-20T15:30:00",
+                "saldo_apos": 5525.49
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1246.81,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-08-05T10:00:00",
+                "saldo_apos": 6772.3
+              },
+              {
+                "tipo": "Saque",
+                "valor": 358.08,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-08-20T15:30:00",
+                "saldo_apos": 6414.22
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1732.85,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-09-05T10:00:00",
+                "saldo_apos": 8147.07
+              },
+              {
+                "tipo": "Saque",
+                "valor": 399.2,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-09-20T15:30:00",
+                "saldo_apos": 7747.87
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 689.38,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-10-05T10:00:00",
+                "saldo_apos": 8437.25
+              },
+              {
+                "tipo": "Saque",
+                "valor": 64.45,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-10-20T15:30:00",
+                "saldo_apos": 8372.8
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 836.27,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-11-05T10:00:00",
+                "saldo_apos": 9209.07
+              },
+              {
+                "tipo": "Saque",
+                "valor": 170.48,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-11-20T15:30:00",
+                "saldo_apos": 9038.59
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 658.67,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-12-05T10:00:00",
+                "saldo_apos": 9697.26
+              }
+            ],
+            "taxa_rendimento": 14.31
+          }
+        ]
+      },
+      {
+        "nome": "Ana",
+        "cpf": "456",
+        "salario": 3500.0,
+        "telefone": "888",
+        "contas": [
+          {
+            "numero_conta": "1004",
+            "tipo": "corrente",
+            "saldo": 11796.65,
+            "transacoes": [
+              {
+                "tipo": "Depósito",
+                "valor": 1789.82,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-01-05T10:00:00",
+                "saldo_apos": 1789.82
+              },
+              {
+                "tipo": "Saque",
+                "valor": 191.61,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-01-20T15:30:00",
+                "saldo_apos": 1598.21
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1414.25,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-02-05T10:00:00",
+                "saldo_apos": 3012.46
+              },
+              {
+                "tipo": "Saque",
+                "valor": 228.03,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-02-20T15:30:00",
+                "saldo_apos": 2784.43
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1854.73,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-03-05T10:00:00",
+                "saldo_apos": 4639.16
+              },
+              {
+                "tipo": "Saque",
+                "valor": 256.48,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-03-20T15:30:00",
+                "saldo_apos": 4382.68
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 750.3,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-04-05T10:00:00",
+                "saldo_apos": 5132.98
+              },
+              {
+                "tipo": "Saque",
+                "valor": 160.98,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-04-20T15:30:00",
+                "saldo_apos": 4972.0
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1254.33,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-05-05T10:00:00",
+                "saldo_apos": 6226.33
+              },
+              {
+                "tipo": "Saque",
+                "valor": 168.23,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-05-20T15:30:00",
+                "saldo_apos": 6058.1
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1293.8,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-06-05T10:00:00",
+                "saldo_apos": 7351.9
+              },
+              {
+                "tipo": "Saque",
+                "valor": 454.02,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-06-20T15:30:00",
+                "saldo_apos": 6897.88
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 978.98,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-07-05T10:00:00",
+                "saldo_apos": 7876.86
+              },
+              {
+                "tipo": "Saque",
+                "valor": 148.69,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-07-20T15:30:00",
+                "saldo_apos": 7728.17
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1995.81,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-08-05T10:00:00",
+                "saldo_apos": 9723.98
+              },
+              {
+                "tipo": "Saque",
+                "valor": 279.29,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-08-20T15:30:00",
+                "saldo_apos": 9444.69
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 454.55,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-09-05T10:00:00",
+                "saldo_apos": 9899.24
+              },
+              {
+                "tipo": "Saque",
+                "valor": 71.2,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-09-20T15:30:00",
+                "saldo_apos": 9828.04
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 486.4,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-10-05T10:00:00",
+                "saldo_apos": 10314.44
+              },
+              {
+                "tipo": "Saque",
+                "valor": 332.35,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-10-20T15:30:00",
+                "saldo_apos": 9982.09
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1646.53,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-11-05T10:00:00",
+                "saldo_apos": 11628.62
+              },
+              {
+                "tipo": "Saque",
+                "valor": 239.97,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-11-20T15:30:00",
+                "saldo_apos": 11388.65
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 408.0,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-12-05T10:00:00",
+                "saldo_apos": 11796.65
+              }
+            ],
+            "taxa_manutencao": 19.54
+          },
+          {
+            "numero_conta": "1005",
+            "tipo": "poupanca",
+            "saldo": 11438.39,
+            "transacoes": [
+              {
+                "tipo": "Depósito",
+                "valor": 1993.41,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-01-05T10:00:00",
+                "saldo_apos": 1993.41
+              },
+              {
+                "tipo": "Saque",
+                "valor": 288.1,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-01-20T15:30:00",
+                "saldo_apos": 1705.31
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1950.83,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-02-05T10:00:00",
+                "saldo_apos": 3656.14
+              },
+              {
+                "tipo": "Saque",
+                "valor": 437.35,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-02-20T15:30:00",
+                "saldo_apos": 3218.79
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 319.52,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-03-05T10:00:00",
+                "saldo_apos": 3538.31
+              },
+              {
+                "tipo": "Saque",
+                "valor": 374.32,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-03-20T15:30:00",
+                "saldo_apos": 3163.99
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1458.91,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-04-05T10:00:00",
+                "saldo_apos": 4622.9
+              },
+              {
+                "tipo": "Saque",
+                "valor": 291.64,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-04-20T15:30:00",
+                "saldo_apos": 4331.26
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 753.6,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-05-05T10:00:00",
+                "saldo_apos": 5084.86
+              },
+              {
+                "tipo": "Saque",
+                "valor": 338.43,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-05-20T15:30:00",
+                "saldo_apos": 4746.43
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 489.64,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-06-05T10:00:00",
+                "saldo_apos": 5236.07
+              },
+              {
+                "tipo": "Saque",
+                "valor": 245.64,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-06-20T15:30:00",
+                "saldo_apos": 4990.43
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1071.33,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-07-05T10:00:00",
+                "saldo_apos": 6061.76
+              },
+              {
+                "tipo": "Saque",
+                "valor": 479.22,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-07-20T15:30:00",
+                "saldo_apos": 5582.54
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1788.95,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-08-05T10:00:00",
+                "saldo_apos": 7371.49
+              },
+              {
+                "tipo": "Saque",
+                "valor": 168.53,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-08-20T15:30:00",
+                "saldo_apos": 7202.96
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1151.0,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-09-05T10:00:00",
+                "saldo_apos": 8353.96
+              },
+              {
+                "tipo": "Saque",
+                "valor": 130.39,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-09-20T15:30:00",
+                "saldo_apos": 8223.57
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1851.47,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-10-05T10:00:00",
+                "saldo_apos": 10075.04
+              },
+              {
+                "tipo": "Saque",
+                "valor": 441.73,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-10-20T15:30:00",
+                "saldo_apos": 9633.31
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 807.36,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-11-05T10:00:00",
+                "saldo_apos": 10440.67
+              },
+              {
+                "tipo": "Saque",
+                "valor": 337.53,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-11-20T15:30:00",
+                "saldo_apos": 10103.14
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1335.25,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-12-05T10:00:00",
+                "saldo_apos": 11438.39
+              }
+            ],
+            "taxa_rendimento": 4.83
+          }
+        ]
+      },
+      {
+        "nome": "Maria",
+        "cpf": "789",
+        "salario": 4200.0,
+        "telefone": "666",
+        "contas": [
+          {
+            "numero_conta": "1006",
+            "tipo": "poupanca",
+            "saldo": 9299.06,
+            "transacoes": [
+              {
+                "tipo": "Depósito",
+                "valor": 1596.27,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-01-05T10:00:00",
+                "saldo_apos": 1596.27
+              },
+              {
+                "tipo": "Saque",
+                "valor": 292.72,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-01-20T15:30:00",
+                "saldo_apos": 1303.55
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1623.67,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-02-05T10:00:00",
+                "saldo_apos": 2927.22
+              },
+              {
+                "tipo": "Saque",
+                "valor": 288.66,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-02-20T15:30:00",
+                "saldo_apos": 2638.56
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 300.97,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-03-05T10:00:00",
+                "saldo_apos": 2939.53
+              },
+              {
+                "tipo": "Saque",
+                "valor": 195.87,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-03-20T15:30:00",
+                "saldo_apos": 2743.66
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 333.11,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-04-05T10:00:00",
+                "saldo_apos": 3076.77
+              },
+              {
+                "tipo": "Saque",
+                "valor": 468.09,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-04-20T15:30:00",
+                "saldo_apos": 2608.68
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1793.83,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-05-05T10:00:00",
+                "saldo_apos": 4402.51
+              },
+              {
+                "tipo": "Saque",
+                "valor": 424.25,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-05-20T15:30:00",
+                "saldo_apos": 3978.26
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 822.77,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-06-05T10:00:00",
+                "saldo_apos": 4801.03
+              },
+              {
+                "tipo": "Saque",
+                "valor": 76.07,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-06-20T15:30:00",
+                "saldo_apos": 4724.96
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1792.62,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-07-05T10:00:00",
+                "saldo_apos": 6517.58
+              },
+              {
+                "tipo": "Saque",
+                "valor": 476.13,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-07-20T15:30:00",
+                "saldo_apos": 6041.45
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 445.61,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-08-05T10:00:00",
+                "saldo_apos": 6487.06
+              },
+              {
+                "tipo": "Saque",
+                "valor": 268.7,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-08-20T15:30:00",
+                "saldo_apos": 6218.36
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 417.66,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-09-05T10:00:00",
+                "saldo_apos": 6636.02
+              },
+              {
+                "tipo": "Saque",
+                "valor": 392.27,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-09-20T15:30:00",
+                "saldo_apos": 6243.75
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1601.92,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-10-05T10:00:00",
+                "saldo_apos": 7845.67
+              },
+              {
+                "tipo": "Saque",
+                "valor": 107.78,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-10-20T15:30:00",
+                "saldo_apos": 7737.89
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1107.98,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-11-05T10:00:00",
+                "saldo_apos": 8845.87
+              },
+              {
+                "tipo": "Saque",
+                "valor": 297.41,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-11-20T15:30:00",
+                "saldo_apos": 8548.46
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 750.6,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-12-05T10:00:00",
+                "saldo_apos": 9299.06
+              }
+            ],
+            "taxa_rendimento": 13.47
+          }
+        ]
+      },
+      {
+        "nome": "Pedro",
+        "cpf": "987",
+        "salario": 2800.0,
+        "telefone": "555",
+        "contas": [
+          {
+            "numero_conta": "1007",
+            "tipo": "corrente",
+            "saldo": 8734.46,
+            "transacoes": [
+              {
+                "tipo": "Depósito",
+                "valor": 1019.33,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-01-05T10:00:00",
+                "saldo_apos": 1019.33
+              },
+              {
+                "tipo": "Saque",
+                "valor": 145.31,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-01-20T15:30:00",
+                "saldo_apos": 874.02
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1216.8,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-02-05T10:00:00",
+                "saldo_apos": 2090.82
+              },
+              {
+                "tipo": "Saque",
+                "valor": 378.47,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-02-20T15:30:00",
+                "saldo_apos": 1712.35
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 641.96,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-03-05T10:00:00",
+                "saldo_apos": 2354.31
+              },
+              {
+                "tipo": "Saque",
+                "valor": 190.27,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-03-20T15:30:00",
+                "saldo_apos": 2164.04
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1991.75,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-04-05T10:00:00",
+                "saldo_apos": 4155.79
+              },
+              {
+                "tipo": "Saque",
+                "valor": 342.45,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-04-20T15:30:00",
+                "saldo_apos": 3813.34
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1044.77,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-05-05T10:00:00",
+                "saldo_apos": 4858.11
+              },
+              {
+                "tipo": "Saque",
+                "valor": 282.91,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-05-20T15:30:00",
+                "saldo_apos": 4575.2
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 505.71,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-06-05T10:00:00",
+                "saldo_apos": 5080.91
+              },
+              {
+                "tipo": "Saque",
+                "valor": 151.11,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-06-20T15:30:00",
+                "saldo_apos": 4929.8
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 874.75,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-07-05T10:00:00",
+                "saldo_apos": 5804.55
+              },
+              {
+                "tipo": "Saque",
+                "valor": 314.74,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-07-20T15:30:00",
+                "saldo_apos": 5489.81
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 691.2,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-08-05T10:00:00",
+                "saldo_apos": 6181.01
+              },
+              {
+                "tipo": "Saque",
+                "valor": 149.1,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-08-20T15:30:00",
+                "saldo_apos": 6031.91
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 420.69,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-09-05T10:00:00",
+                "saldo_apos": 6452.6
+              },
+              {
+                "tipo": "Saque",
+                "valor": 334.0,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-09-20T15:30:00",
+                "saldo_apos": 6118.6
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 689.2,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-10-05T10:00:00",
+                "saldo_apos": 6807.8
+              },
+              {
+                "tipo": "Saque",
+                "valor": 457.44,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-10-20T15:30:00",
+                "saldo_apos": 6350.36
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1761.38,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-11-05T10:00:00",
+                "saldo_apos": 8111.74
+              },
+              {
+                "tipo": "Saque",
+                "valor": 81.89,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-11-20T15:30:00",
+                "saldo_apos": 8029.85
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 704.61,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-12-05T10:00:00",
+                "saldo_apos": 8734.46
+              }
+            ],
+            "taxa_manutencao": 26.72
+          }
+        ]
+      },
+      {
+        "nome": "Carlos",
+        "cpf": "147",
+        "salario": 5100.0,
+        "telefone": "444",
+        "contas": [
+          {
+            "numero_conta": "1008",
+            "tipo": "corrente",
+            "saldo": 12194.91,
+            "transacoes": [
+              {
+                "tipo": "Depósito",
+                "valor": 664.2,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-01-05T10:00:00",
+                "saldo_apos": 664.2
+              },
+              {
+                "tipo": "Saque",
+                "valor": 109.54,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-01-20T15:30:00",
+                "saldo_apos": 554.66
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1890.37,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-02-05T10:00:00",
+                "saldo_apos": 2445.03
+              },
+              {
+                "tipo": "Saque",
+                "valor": 306.97,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-02-20T15:30:00",
+                "saldo_apos": 2138.06
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1103.54,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-03-05T10:00:00",
+                "saldo_apos": 3241.6
+              },
+              {
+                "tipo": "Saque",
+                "valor": 403.08,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-03-20T15:30:00",
+                "saldo_apos": 2838.52
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1672.74,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-04-05T10:00:00",
+                "saldo_apos": 4511.26
+              },
+              {
+                "tipo": "Saque",
+                "valor": 135.68,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-04-20T15:30:00",
+                "saldo_apos": 4375.58
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 464.78,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-05-05T10:00:00",
+                "saldo_apos": 4840.36
+              },
+              {
+                "tipo": "Saque",
+                "valor": 243.97,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-05-20T15:30:00",
+                "saldo_apos": 4596.39
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1020.08,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-06-05T10:00:00",
+                "saldo_apos": 5616.47
+              },
+              {
+                "tipo": "Saque",
+                "valor": 260.16,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-06-20T15:30:00",
+                "saldo_apos": 5356.31
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1539.43,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-07-05T10:00:00",
+                "saldo_apos": 6895.74
+              },
+              {
+                "tipo": "Saque",
+                "valor": 353.01,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-07-20T15:30:00",
+                "saldo_apos": 6542.73
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1973.08,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-08-05T10:00:00",
+                "saldo_apos": 8515.81
+              },
+              {
+                "tipo": "Saque",
+                "valor": 94.29,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-08-20T15:30:00",
+                "saldo_apos": 8421.52
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 984.46,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-09-05T10:00:00",
+                "saldo_apos": 9405.98
+              },
+              {
+                "tipo": "Saque",
+                "valor": 202.69,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-09-20T15:30:00",
+                "saldo_apos": 9203.29
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1764.84,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-10-05T10:00:00",
+                "saldo_apos": 10968.13
+              },
+              {
+                "tipo": "Saque",
+                "valor": 161.9,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-10-20T15:30:00",
+                "saldo_apos": 10806.23
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 623.36,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-11-05T10:00:00",
+                "saldo_apos": 11429.59
+              },
+              {
+                "tipo": "Saque",
+                "valor": 251.88,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-11-20T15:30:00",
+                "saldo_apos": 11177.71
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1017.2,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-12-05T10:00:00",
+                "saldo_apos": 12194.91
+              }
+            ],
+            "taxa_manutencao": 16.96
+          },
+          {
+            "numero_conta": "1009",
+            "tipo": "poupanca",
+            "saldo": 12152.89,
+            "transacoes": [
+              {
+                "tipo": "Depósito",
+                "valor": 724.67,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-01-05T10:00:00",
+                "saldo_apos": 724.67
+              },
+              {
+                "tipo": "Saque",
+                "valor": 465.47,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-01-20T15:30:00",
+                "saldo_apos": 259.2
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1053.32,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-02-05T10:00:00",
+                "saldo_apos": 1312.52
+              },
+              {
+                "tipo": "Saque",
+                "valor": 437.61,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-02-20T15:30:00",
+                "saldo_apos": 874.91
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1235.55,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-03-05T10:00:00",
+                "saldo_apos": 2110.46
+              },
+              {
+                "tipo": "Saque",
+                "valor": 72.76,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-03-20T15:30:00",
+                "saldo_apos": 2037.7
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1998.78,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-04-05T10:00:00",
+                "saldo_apos": 4036.48
+              },
+              {
+                "tipo": "Saque",
+                "valor": 426.21,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-04-20T15:30:00",
+                "saldo_apos": 3610.27
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1947.29,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-05-05T10:00:00",
+                "saldo_apos": 5557.56
+              },
+              {
+                "tipo": "Saque",
+                "valor": 466.87,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-05-20T15:30:00",
+                "saldo_apos": 5090.69
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1742.78,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-06-05T10:00:00",
+                "saldo_apos": 6833.47
+              },
+              {
+                "tipo": "Saque",
+                "valor": 124.84,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-06-20T15:30:00",
+                "saldo_apos": 6708.63
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1125.59,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-07-05T10:00:00",
+                "saldo_apos": 7834.22
+              },
+              {
+                "tipo": "Saque",
+                "valor": 146.19,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-07-20T15:30:00",
+                "saldo_apos": 7688.03
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 981.77,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-08-05T10:00:00",
+                "saldo_apos": 8669.8
+              },
+              {
+                "tipo": "Saque",
+                "valor": 76.39,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-08-20T15:30:00",
+                "saldo_apos": 8593.41
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 944.25,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-09-05T10:00:00",
+                "saldo_apos": 9537.66
+              },
+              {
+                "tipo": "Saque",
+                "valor": 493.39,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-09-20T15:30:00",
+                "saldo_apos": 9044.27
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 750.85,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-10-05T10:00:00",
+                "saldo_apos": 9795.12
+              },
+              {
+                "tipo": "Saque",
+                "valor": 402.83,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-10-20T15:30:00",
+                "saldo_apos": 9392.29
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1073.51,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-11-05T10:00:00",
+                "saldo_apos": 10465.8
+              },
+              {
+                "tipo": "Saque",
+                "valor": 240.35,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-11-20T15:30:00",
+                "saldo_apos": 10225.45
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1927.44,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-12-05T10:00:00",
+                "saldo_apos": 12152.89
+              }
+            ],
+            "taxa_rendimento": 14.95
+          }
+        ]
+      },
+      {
+        "nome": "Juliana",
+        "cpf": "258",
+        "salario": 3200.0,
+        "telefone": "333",
+        "contas": [
+          {
+            "numero_conta": "1010",
+            "tipo": "poupanca",
+            "saldo": 9432.75,
+            "transacoes": [
+              {
+                "tipo": "Depósito",
+                "valor": 1244.81,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-01-05T10:00:00",
+                "saldo_apos": 1244.81
+              },
+              {
+                "tipo": "Saque",
+                "valor": 373.28,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-01-20T15:30:00",
+                "saldo_apos": 871.53
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 563.15,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-02-05T10:00:00",
+                "saldo_apos": 1434.68
+              },
+              {
+                "tipo": "Saque",
+                "valor": 183.52,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-02-20T15:30:00",
+                "saldo_apos": 1251.16
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1946.81,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-03-05T10:00:00",
+                "saldo_apos": 3197.97
+              },
+              {
+                "tipo": "Saque",
+                "valor": 310.63,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-03-20T15:30:00",
+                "saldo_apos": 2887.34
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1221.73,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-04-05T10:00:00",
+                "saldo_apos": 4109.07
+              },
+              {
+                "tipo": "Saque",
+                "valor": 386.59,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-04-20T15:30:00",
+                "saldo_apos": 3722.48
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 397.18,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-05-05T10:00:00",
+                "saldo_apos": 4119.66
+              },
+              {
+                "tipo": "Saque",
+                "valor": 312.88,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-05-20T15:30:00",
+                "saldo_apos": 3806.78
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1154.85,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-06-05T10:00:00",
+                "saldo_apos": 4961.63
+              },
+              {
+                "tipo": "Saque",
+                "valor": 433.72,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-06-20T15:30:00",
+                "saldo_apos": 4527.91
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 567.64,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-07-05T10:00:00",
+                "saldo_apos": 5095.55
+              },
+              {
+                "tipo": "Saque",
+                "valor": 482.35,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-07-20T15:30:00",
+                "saldo_apos": 4613.2
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 436.19,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-08-05T10:00:00",
+                "saldo_apos": 5049.39
+              },
+              {
+                "tipo": "Saque",
+                "valor": 133.62,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-08-20T15:30:00",
+                "saldo_apos": 4915.77
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1311.56,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-09-05T10:00:00",
+                "saldo_apos": 6227.33
+              },
+              {
+                "tipo": "Saque",
+                "valor": 353.85,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-09-20T15:30:00",
+                "saldo_apos": 5873.48
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 699.85,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-10-05T10:00:00",
+                "saldo_apos": 6573.33
+              },
+              {
+                "tipo": "Saque",
+                "valor": 103.95,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-10-20T15:30:00",
+                "saldo_apos": 6469.38
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1813.49,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-11-05T10:00:00",
+                "saldo_apos": 8282.87
+              },
+              {
+                "tipo": "Saque",
+                "valor": 160.8,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-11-20T15:30:00",
+                "saldo_apos": 8122.07
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1310.68,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-12-05T10:00:00",
+                "saldo_apos": 9432.75
+              }
+            ],
+            "taxa_rendimento": 10.43
+          }
+        ]
+      },
+      {
+        "nome": "Marcos",
+        "cpf": "369",
+        "salario": 4500.0,
+        "telefone": "222",
+        "contas": [
+          {
+            "numero_conta": "1011",
+            "tipo": "corrente",
+            "saldo": 8382.5,
+            "transacoes": [
+              {
+                "tipo": "Depósito",
+                "valor": 1012.68,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-01-05T10:00:00",
+                "saldo_apos": 1012.68
+              },
+              {
+                "tipo": "Saque",
+                "valor": 312.65,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-01-20T15:30:00",
+                "saldo_apos": 700.03
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1188.73,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-02-05T10:00:00",
+                "saldo_apos": 1888.76
+              },
+              {
+                "tipo": "Saque",
+                "valor": 470.62,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-02-20T15:30:00",
+                "saldo_apos": 1418.14
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 647.24,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-03-05T10:00:00",
+                "saldo_apos": 2065.38
+              },
+              {
+                "tipo": "Saque",
+                "valor": 372.29,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-03-20T15:30:00",
+                "saldo_apos": 1693.09
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 705.77,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-04-05T10:00:00",
+                "saldo_apos": 2398.86
+              },
+              {
+                "tipo": "Saque",
+                "valor": 228.1,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-04-20T15:30:00",
+                "saldo_apos": 2170.76
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1441.87,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-05-05T10:00:00",
+                "saldo_apos": 3612.63
+              },
+              {
+                "tipo": "Saque",
+                "valor": 185.0,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-05-20T15:30:00",
+                "saldo_apos": 3427.63
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 837.5,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-06-05T10:00:00",
+                "saldo_apos": 4265.13
+              },
+              {
+                "tipo": "Saque",
+                "valor": 388.34,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-06-20T15:30:00",
+                "saldo_apos": 3876.79
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 423.32,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-07-05T10:00:00",
+                "saldo_apos": 4300.11
+              },
+              {
+                "tipo": "Saque",
+                "valor": 256.23,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-07-20T15:30:00",
+                "saldo_apos": 4043.88
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1997.37,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-08-05T10:00:00",
+                "saldo_apos": 6041.25
+              },
+              {
+                "tipo": "Saque",
+                "valor": 498.24,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-08-20T15:30:00",
+                "saldo_apos": 5543.01
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 424.54,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-09-05T10:00:00",
+                "saldo_apos": 5967.55
+              },
+              {
+                "tipo": "Saque",
+                "valor": 145.92,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-09-20T15:30:00",
+                "saldo_apos": 5821.63
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 750.84,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-10-05T10:00:00",
+                "saldo_apos": 6572.47
+              },
+              {
+                "tipo": "Saque",
+                "valor": 469.97,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-10-20T15:30:00",
+                "saldo_apos": 6102.5
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1797.47,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-11-05T10:00:00",
+                "saldo_apos": 7899.97
+              },
+              {
+                "tipo": "Saque",
+                "valor": 445.67,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-11-20T15:30:00",
+                "saldo_apos": 7454.3
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 928.2,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-12-05T10:00:00",
+                "saldo_apos": 8382.5
+              }
+            ],
+            "taxa_manutencao": 13.94
+          }
+        ]
+      },
+      {
+        "nome": "Beatriz",
+        "cpf": "159",
+        "salario": 3900.0,
+        "telefone": "111",
+        "contas": [
+          {
+            "numero_conta": "1012",
+            "tipo": "poupanca",
+            "saldo": 12063.61,
+            "transacoes": [
+              {
+                "tipo": "Depósito",
+                "valor": 1717.37,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-01-05T10:00:00",
+                "saldo_apos": 1717.37
+              },
+              {
+                "tipo": "Saque",
+                "valor": 366.59,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-01-20T15:30:00",
+                "saldo_apos": 1350.78
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1339.85,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-02-05T10:00:00",
+                "saldo_apos": 2690.63
+              },
+              {
+                "tipo": "Saque",
+                "valor": 494.25,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-02-20T15:30:00",
+                "saldo_apos": 2196.38
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1411.76,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-03-05T10:00:00",
+                "saldo_apos": 3608.14
+              },
+              {
+                "tipo": "Saque",
+                "valor": 53.52,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-03-20T15:30:00",
+                "saldo_apos": 3554.62
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1689.08,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-04-05T10:00:00",
+                "saldo_apos": 5243.7
+              },
+              {
+                "tipo": "Saque",
+                "valor": 184.72,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-04-20T15:30:00",
+                "saldo_apos": 5058.98
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1427.76,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-05-05T10:00:00",
+                "saldo_apos": 6486.74
+              },
+              {
+                "tipo": "Saque",
+                "valor": 472.52,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-05-20T15:30:00",
+                "saldo_apos": 6014.22
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 528.29,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-06-05T10:00:00",
+                "saldo_apos": 6542.51
+              },
+              {
+                "tipo": "Saque",
+                "valor": 101.94,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-06-20T15:30:00",
+                "saldo_apos": 6440.57
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 481.96,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-07-05T10:00:00",
+                "saldo_apos": 6922.53
+              },
+              {
+                "tipo": "Saque",
+                "valor": 298.95,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-07-20T15:30:00",
+                "saldo_apos": 6623.58
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 762.99,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-08-05T10:00:00",
+                "saldo_apos": 7386.57
+              },
+              {
+                "tipo": "Saque",
+                "valor": 322.17,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-08-20T15:30:00",
+                "saldo_apos": 7064.4
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1519.94,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-09-05T10:00:00",
+                "saldo_apos": 8584.34
+              },
+              {
+                "tipo": "Saque",
+                "valor": 141.62,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-09-20T15:30:00",
+                "saldo_apos": 8442.72
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1378.2,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-10-05T10:00:00",
+                "saldo_apos": 9820.92
+              },
+              {
+                "tipo": "Saque",
+                "valor": 168.79,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-10-20T15:30:00",
+                "saldo_apos": 9652.13
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1130.5,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-11-05T10:00:00",
+                "saldo_apos": 10782.63
+              },
+              {
+                "tipo": "Saque",
+                "valor": 457.4,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-11-20T15:30:00",
+                "saldo_apos": 10325.23
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1738.38,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-12-05T10:00:00",
+                "saldo_apos": 12063.61
+              }
+            ],
+            "taxa_rendimento": 4.11
+          }
+        ]
+      },
+      {
+        "nome": "Lucas",
+        "cpf": "753",
+        "salario": 2300.0,
+        "telefone": "101",
+        "contas": [
+          {
+            "numero_conta": "1013",
+            "tipo": "corrente",
+            "saldo": 10990.88,
+            "transacoes": [
+              {
+                "tipo": "Depósito",
+                "valor": 1020.08,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-01-05T10:00:00",
+                "saldo_apos": 1020.08
+              },
+              {
+                "tipo": "Saque",
+                "valor": 174.51,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-01-20T15:30:00",
+                "saldo_apos": 845.57
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 306.03,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-02-05T10:00:00",
+                "saldo_apos": 1151.6
+              },
+              {
+                "tipo": "Saque",
+                "valor": 397.0,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-02-20T15:30:00",
+                "saldo_apos": 754.6
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1383.09,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-03-05T10:00:00",
+                "saldo_apos": 2137.69
+              },
+              {
+                "tipo": "Saque",
+                "valor": 167.88,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-03-20T15:30:00",
+                "saldo_apos": 1969.81
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1560.09,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-04-05T10:00:00",
+                "saldo_apos": 3529.9
+              },
+              {
+                "tipo": "Saque",
+                "valor": 298.26,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-04-20T15:30:00",
+                "saldo_apos": 3231.64
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1027.07,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-05-05T10:00:00",
+                "saldo_apos": 4258.71
+              },
+              {
+                "tipo": "Saque",
+                "valor": 54.35,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-05-20T15:30:00",
+                "saldo_apos": 4204.36
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 427.91,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-06-05T10:00:00",
+                "saldo_apos": 4632.27
+              },
+              {
+                "tipo": "Saque",
+                "valor": 447.4,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-06-20T15:30:00",
+                "saldo_apos": 4184.87
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1836.68,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-07-05T10:00:00",
+                "saldo_apos": 6021.55
+              },
+              {
+                "tipo": "Saque",
+                "valor": 295.52,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-07-20T15:30:00",
+                "saldo_apos": 5726.03
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1718.81,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-08-05T10:00:00",
+                "saldo_apos": 7444.84
+              },
+              {
+                "tipo": "Saque",
+                "valor": 312.13,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-08-20T15:30:00",
+                "saldo_apos": 7132.71
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 551.76,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-09-05T10:00:00",
+                "saldo_apos": 7684.47
+              },
+              {
+                "tipo": "Saque",
+                "valor": 107.35,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-09-20T15:30:00",
+                "saldo_apos": 7577.12
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 824.04,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-10-05T10:00:00",
+                "saldo_apos": 8401.16
+              },
+              {
+                "tipo": "Saque",
+                "valor": 454.54,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-10-20T15:30:00",
+                "saldo_apos": 7946.62
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1653.41,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-11-05T10:00:00",
+                "saldo_apos": 9600.03
+              },
+              {
+                "tipo": "Saque",
+                "valor": 437.32,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-11-20T15:30:00",
+                "saldo_apos": 9162.71
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1828.17,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-12-05T10:00:00",
+                "saldo_apos": 10990.88
+              }
+            ],
+            "taxa_manutencao": 15.25
+          }
+        ]
+      },
+      {
+        "nome": "Fernanda",
+        "cpf": "852",
+        "salario": 6000.0,
+        "telefone": "202",
+        "contas": [
+          {
+            "numero_conta": "1014",
+            "tipo": "poupanca",
+            "saldo": 11486.62,
+            "transacoes": [
+              {
+                "tipo": "Depósito",
+                "valor": 724.2,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-01-05T10:00:00",
+                "saldo_apos": 724.2
+              },
+              {
+                "tipo": "Saque",
+                "valor": 96.26,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-01-20T15:30:00",
+                "saldo_apos": 627.94
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1626.2,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-02-05T10:00:00",
+                "saldo_apos": 2254.14
+              },
+              {
+                "tipo": "Saque",
+                "valor": 447.86,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-02-20T15:30:00",
+                "saldo_apos": 1806.28
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 990.84,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-03-05T10:00:00",
+                "saldo_apos": 2797.12
+              },
+              {
+                "tipo": "Saque",
+                "valor": 329.3,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-03-20T15:30:00",
+                "saldo_apos": 2467.82
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 562.74,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-04-05T10:00:00",
+                "saldo_apos": 3030.56
+              },
+              {
+                "tipo": "Saque",
+                "valor": 468.45,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-04-20T15:30:00",
+                "saldo_apos": 2562.11
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1769.83,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-05-05T10:00:00",
+                "saldo_apos": 4331.94
+              },
+              {
+                "tipo": "Saque",
+                "valor": 489.29,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-05-20T15:30:00",
+                "saldo_apos": 3842.65
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1678.31,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-06-05T10:00:00",
+                "saldo_apos": 5520.96
+              },
+              {
+                "tipo": "Saque",
+                "valor": 446.64,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-06-20T15:30:00",
+                "saldo_apos": 5074.32
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 342.14,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-07-05T10:00:00",
+                "saldo_apos": 5416.46
+              },
+              {
+                "tipo": "Saque",
+                "valor": 381.45,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-07-20T15:30:00",
+                "saldo_apos": 5035.01
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 864.72,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-08-05T10:00:00",
+                "saldo_apos": 5899.73
+              },
+              {
+                "tipo": "Saque",
+                "valor": 468.87,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-08-20T15:30:00",
+                "saldo_apos": 5430.86
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1663.8,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-09-05T10:00:00",
+                "saldo_apos": 7094.66
+              },
+              {
+                "tipo": "Saque",
+                "valor": 438.83,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-09-20T15:30:00",
+                "saldo_apos": 6655.83
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1678.27,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-10-05T10:00:00",
+                "saldo_apos": 8334.1
+              },
+              {
+                "tipo": "Saque",
+                "valor": 170.06,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-10-20T15:30:00",
+                "saldo_apos": 8164.04
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1638.54,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-11-05T10:00:00",
+                "saldo_apos": 9802.58
+              },
+              {
+                "tipo": "Saque",
+                "valor": 98.64,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-11-20T15:30:00",
+                "saldo_apos": 9703.94
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1782.68,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-12-05T10:00:00",
+                "saldo_apos": 11486.62
+              }
+            ],
+            "taxa_rendimento": 13.3
+          }
+        ]
+      },
+      {
+        "nome": "Gabriel",
+        "cpf": "951",
+        "salario": 3100.0,
+        "telefone": "303",
+        "contas": [
+          {
+            "numero_conta": "1015",
+            "tipo": "corrente",
+            "saldo": 13748.6,
+            "transacoes": [
+              {
+                "tipo": "Depósito",
+                "valor": 678.14,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-01-05T10:00:00",
+                "saldo_apos": 678.14
+              },
+              {
+                "tipo": "Saque",
+                "valor": 417.46,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-01-20T15:30:00",
+                "saldo_apos": 260.68
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1082.52,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-02-05T10:00:00",
+                "saldo_apos": 1343.2
+              },
+              {
+                "tipo": "Saque",
+                "valor": 187.34,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-02-20T15:30:00",
+                "saldo_apos": 1155.86
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1652.09,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-03-05T10:00:00",
+                "saldo_apos": 2807.95
+              },
+              {
+                "tipo": "Saque",
+                "valor": 152.42,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-03-20T15:30:00",
+                "saldo_apos": 2655.53
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 340.23,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-04-05T10:00:00",
+                "saldo_apos": 2995.76
+              },
+              {
+                "tipo": "Saque",
+                "valor": 136.91,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-04-20T15:30:00",
+                "saldo_apos": 2858.85
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 858.05,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-05-05T10:00:00",
+                "saldo_apos": 3716.9
+              },
+              {
+                "tipo": "Saque",
+                "valor": 438.96,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-05-20T15:30:00",
+                "saldo_apos": 3277.94
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1943.71,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-06-05T10:00:00",
+                "saldo_apos": 5221.65
+              },
+              {
+                "tipo": "Saque",
+                "valor": 175.61,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-06-20T15:30:00",
+                "saldo_apos": 5046.04
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1390.52,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-07-05T10:00:00",
+                "saldo_apos": 6436.56
+              },
+              {
+                "tipo": "Saque",
+                "valor": 229.86,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-07-20T15:30:00",
+                "saldo_apos": 6206.7
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1967.95,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-08-05T10:00:00",
+                "saldo_apos": 8174.65
+              },
+              {
+                "tipo": "Saque",
+                "valor": 291.3,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-08-20T15:30:00",
+                "saldo_apos": 7883.35
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1896.7,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-09-05T10:00:00",
+                "saldo_apos": 9780.05
+              },
+              {
+                "tipo": "Saque",
+                "valor": 101.9,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-09-20T15:30:00",
+                "saldo_apos": 9678.15
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1949.68,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-10-05T10:00:00",
+                "saldo_apos": 11627.83
+              },
+              {
+                "tipo": "Saque",
+                "valor": 130.36,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-10-20T15:30:00",
+                "saldo_apos": 11497.47
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 1936.31,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-11-05T10:00:00",
+                "saldo_apos": 13433.78
+              },
+              {
+                "tipo": "Saque",
+                "valor": 169.46,
+                "descricao": "Saque mensal realizado",
+                "data_hora": "2026-11-20T15:30:00",
+                "saldo_apos": 13264.32
+              },
+              {
+                "tipo": "Depósito",
+                "valor": 484.28,
+                "descricao": "Depósito mensal realizado",
+                "data_hora": "2026-12-05T10:00:00",
+                "saldo_apos": 13748.6
+              }
+            ],
+            "taxa_manutencao": 20.86
+          }
+        ]
+      }
+    ]
+  }
+]
